@@ -42,4 +42,4 @@ This dashboard provides a clear vendor performance view to support **procurement
 
 ## 📈 Project screenshot
 
-<img src="/Users/sakshisingh/Sakshi/Projects/Vendor Performance Analytics/Vendor Performance Analysis Dashboard.png" alt="Vendor Performance Dashboard" width="100%">
+![Vendor Performance Dashboard](Vendor%20Performance%20Analysis%20Dashboard.png)
